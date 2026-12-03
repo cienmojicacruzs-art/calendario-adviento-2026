@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24 Días de Luz y Sinceridad ✨</title>
+
+  <!-- Google Fonts: Tipografía elegante tipo carta (Playfair Display & Lora) + lectura limpia (Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pine: {
+              950: '#0C1B13',
+              900: '#132A1E',
+              800: '#1B4332',
+              700: '#2D6A4F',
+            },
+            burgundy: {
+              900: '#4A1217',
+              800: '#6B1D24',
+              700: '#8C2730',
+            },
+            cream: {
+              50: '#FFFDFB',
+              100: '#FDF8F5',
+              200: '#F5EBE4',
+              300: '#E6D5C8',
+            },
+            gold: {
+              300: '#E9D18B',
+              400: '#D4AF37',
+              500: '#B89225',
+              600: '#947318',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            bodySerif: ['"Lora"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background: radial-gradient(circle at top center, #1b4332 0%, #132a1e 55%, #0c1b13 100%);
+      color: #fdf8f5;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .paper-texture {
+      background-color: #fdf8f5;
+      background-image: radial-gradient(#e6d5c8 0.55px, transparent 0.55px),
+        radial-gradient(#e6d5c8 0.55px, #fdf8f5 0.55px);
+      background-size: 22px 22px;
+      background-position: 0 0, 11px 11px;
+    }
+
+    .door-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+    }
+
+    .door-unlocked:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 16px 32px -10px rgba(212, 175, 55, 0.32),
+        0 0 18px rgba(212, 175, 55, 0.15);
+    }
+
+    @keyframes gentleGlow {
+      0%, 100% {
+        box-shadow: 0 0 10px rgba(212, 175, 55, 0.14);
+      }
+      50% {
+        box-shadow: 0 0 22px rgba(212, 175, 55, 0.34);
+      }
+    }
+
+    .door-available-pulse {
+      animation: gentleGlow 3.2s infinite ease-in-out;
+    }
+
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px) rotate(-1deg); }
+      40% { transform: translateX(6px) rotate(1deg); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+
+    .animate-shake {
+      animation: gentleShake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+    }
+
+    @keyframes letterReveal {
+      0% {
+        opacity: 0;
+        transform: perspective(900px) rotateX(-12deg) translateY(20px) scale(0.95);
+      }
+      100% {
+        opacity: 1;
+        transform: perspective(900px) rotateX(0deg) translateY(0) scale(1);
+      }
+    }
+
+    .letter-modal-enter {
+      animation: letterReveal 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .polaroid-frame {
+      background: #ffffff;
+      padding: 12px 12px 32px 12px;
+      box-shadow: 0 10px 25px -5px rgba(19, 42, 30, 0.18),
+        0 4px 10px -2px rgba(19, 42, 30, 0.08);
+      transform: rotate(-1.2deg);
+      transition: transform 0.3s ease;
+    }
+    .polaroid-frame:hover {
+      transform: rotate(0deg) scale(1.01);
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: rgba(230, 213, 200, 0.4);
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #c5a880;
+      border-radius: 9999px;
+    }
+
+    @keyframes bokehFloat1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(26px, -22px) scale(1.08); }
+    }
+
+    @keyframes bokehFloat2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-28px, 20px) scale(1.06); }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-400/30 selection:text-cream-50">
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <!-- Luces bokeh ambientales cálidas -->
+    <div
+      class="absolute -top-24 left-1/4 w-96 h-96 rounded-full blur-3xl opacity-30"
+      style="background: radial-gradient(circle, rgba(212,175,55,0.6) 0%, rgba(212,175,55,0) 70%); animation: bokehFloat1 11s ease-in-out infinite;"
+    ></div>
+    <div
+      class="absolute top-1/3 -right-20 w-[30rem] h-[30rem] rounded-full blur-3xl opacity-25"
+      style="background: radial-gradient(circle, rgba(140,39,48,0.7) 0%, rgba(140,39,48,0) 70%); animation: bokehFloat2 14s ease-in-out infinite;"
+    ></div>
+    <div
+      class="absolute bottom-0 left-1/6 w-[28rem] h-[28rem] rounded-full blur-3xl opacity-25"
+      style="background: radial-gradient(circle, rgba(45,106,79,0.75) 0%, rgba(45,106,79,0) 70%); animation: bokehFloat1 13s ease-in-out 2s infinite;"
+    ></div>
+    <div
+      class="absolute top-2/3 left-1/2 w-80 h-80 rounded-full blur-3xl opacity-20"
+      style="background: radial-gradient(circle, rgba(244,114,182,0.45) 0%, rgba(244,114,182,0) 70%); animation: bokehFloat2 12s ease-in-out 1s infinite;"
+    ></div>
+
+    <!-- Guirnalda superior de luces navideñas cálidas de lado a lado -->
+    <svg viewBox="0 0 1440 95" preserveAspectRatio="none" class="w-full h-20 sm:h-24 opacity-80">
+      <path d="M0,12 Q180,55 360,18 T720,18 T1080,18 T1440,14" fill="none" stroke="#132A1E" stroke-width="3"/>
+      <path d="M0,12 Q180,55 360,18 T720,18 T1080,18 T1440,14" fill="none" stroke="#D4AF37" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+      <!-- Bombillitos -->
+      <g>
+        <circle cx="90" cy="31" r="5" fill="#FBBF24"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="180" cy="35" r="5.5" fill="#F472B6"><animate attributeName="opacity" values="1;0.4;1" dur="2.7s" repeatCount="indefinite"/></circle>
+        <circle cx="270" cy="29" r="5" fill="#EF4444"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.1s" repeatCount="indefinite"/></circle>
+        <circle cx="360" cy="18" r="5.5" fill="#34D399"><animate attributeName="opacity" values="1;0.45;1" dur="2.9s" repeatCount="indefinite"/></circle>
+        <circle cx="450" cy="29" r="5" fill="#FBBF24"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/></circle>
+        <circle cx="540" cy="35" r="5.5" fill="#EF4444"><animate attributeName="opacity" values="1;0.5;1" dur="2.3s" repeatCount="indefinite"/></circle>
+        <circle cx="630" cy="29" r="5" fill="#F472B6"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite"/></circle>
+        <circle cx="720" cy="18" r="5.5" fill="#FBBF24"><animate attributeName="opacity" values="1;0.4;1" dur="2.0s" repeatCount="indefinite"/></circle>
+        <circle cx="810" cy="29" r="5" fill="#34D399"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/></circle>
+        <circle cx="900" cy="35" r="5.5" fill="#FBBF24"><animate attributeName="opacity" values="1;0.45;1" dur="2.5s" repeatCount="indefinite"/></circle>
+        <circle cx="990" cy="29" r="5" fill="#EF4444"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="1080" cy="18" r="5.5" fill="#F472B6"><animate attributeName="opacity" values="1;0.5;1" dur="2.7s" repeatCount="indefinite"/></circle>
+        <circle cx="1170" cy="29" r="5" fill="#FBBF24"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.3s" repeatCount="indefinite"/></circle>
+        <circle cx="1260" cy="35" r="5.5" fill="#34D399"><animate attributeName="opacity" values="1;0.4;1" dur="2.9s" repeatCount="indefinite"/></circle>
+        <circle cx="1350" cy="28" r="5" fill="#EF4444"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/></circle>
+      </g>
+    </svg>
+
+    <!-- Bolitas de navidad en forma de corazón colgando -->
+    <svg viewBox="0 0 80 120" class="absolute top-12 left-3 sm:left-8 w-12 sm:w-16 h-20 opacity-45" style="animation: bokehFloat2 9s ease-in-out infinite;">
+      <line x1="40" y1="0" x2="40" y2="24" stroke="#E9D18B" stroke-width="1.5" stroke-dasharray="2 2"/>
+      <rect x="35" y="22" width="10" height="6" rx="1.5" fill="#D4AF37"/>
+      <path d="M40 76 C40 76, 16 59, 16 42 C16 33, 23 27, 31 27 C36 27, 39 30, 40 33 C41 30, 44 27, 49 27 C57 27, 64 33, 64 42 C64 59, 40 76, 40 76 Z" fill="#9B1C26" stroke="#E9D18B" stroke-width="1.8"/>
+      <circle cx="31" cy="39" r="3" fill="#FFFDFB" opacity="0.55"/>
+    </svg>
+
+    <svg viewBox="0 0 80 135" class="absolute top-20 right-3 sm:right-10 w-14 sm:w-18 h-24 opacity-45" style="animation: bokehFloat1 11s ease-in-out 1.5s infinite;">
+      <line x1="40" y1="0" x2="40" y2="30" stroke="#E9D18B" stroke-width="1.5" stroke-dasharray="2 2"/>
+      <rect x="35" y="28" width="10" height="6" rx="1.5" fill="#D4AF37"/>
+      <path d="M40 84 C40 84, 14 66, 14 48 C14 38, 22 32, 30 32 C35.5 32, 38.8 35.2, 40 38.5 C41.2 35.2, 44.5 32, 50 32 C58 32, 66 38, 66 48 C66 66, 40 84, 40 84 Z" fill="#F472B6" stroke="#FCE7F3" stroke-width="1.8"/>
+      <circle cx="30" cy="45" r="3.2" fill="#FFFDFB" opacity="0.55"/>
+    </svg>
+
+    <svg viewBox="0 0 80 115" class="hidden sm:block absolute top-14 left-1/4 w-12 h-18 opacity-35" style="animation: bokehFloat1 10s ease-in-out 0.7s infinite;">
+      <line x1="40" y1="0" x2="40" y2="20" stroke="#E9D18B" stroke-width="1.4" stroke-dasharray="2 2"/>
+      <rect x="35" y="18" width="10" height="5" rx="1.5" fill="#D4AF37"/>
+      <path d="M40 70 C40 70, 18 54, 18 39 C18 31, 24 25, 31.5 25 C36 25, 39 28, 40 31 C41 28, 44 25, 48.5 25 C56 25, 62 31, 62 39 C62 54, 40 70, 40 70 Z" fill="#D4AF37" stroke="#FFFDFB" stroke-width="1.5"/>
+    </svg>
+
+    <svg viewBox="0 0 80 115" class="hidden sm:block absolute top-14 right-1/4 w-12 h-18 opacity-35" style="animation: bokehFloat2 10.5s ease-in-out 2s infinite;">
+      <line x1="40" y1="0" x2="40" y2="20" stroke="#E9D18B" stroke-width="1.4" stroke-dasharray="2 2"/>
+      <rect x="35" y="18" width="10" height="5" rx="1.5" fill="#D4AF37"/>
+      <path d="M40 70 C40 70, 18 54, 18 39 C18 31, 24 25, 31.5 25 C36 25, 39 28, 40 31 C41 28, 44 25, 48.5 25 C56 25, 62 31, 62 39 C62 54, 40 70, 40 70 Z" fill="#8C2730" stroke="#E9D18B" stroke-width="1.5"/>
+    </svg>
+
+    <!-- Bastones de caramelo navideños en los laterales -->
+    <svg viewBox="0 0 80 120" class="hidden md:block absolute top-[38%] left-5 w-14 h-20 opacity-40 -rotate-12" style="animation: bokehFloat1 12s ease-in-out infinite;">
+      <path d="M48 102 L48 44 C48 26, 22 26, 22 44 L22 52" fill="none" stroke="#FFFDFB" stroke-width="12" stroke-linecap="round"/>
+      <path d="M48 102 L48 44 C48 26, 22 26, 22 44 L22 52" fill="none" stroke="#B91C2C" stroke-width="12" stroke-linecap="round" stroke-dasharray="8 10"/>
+    </svg>
+
+    <svg viewBox="0 0 80 120" class="hidden md:block absolute top-[46%] right-6 w-14 h-20 opacity-40 rotate-12" style="animation: bokehFloat2 13s ease-in-out 1s infinite;">
+      <path d="M32 102 L32 44 C32 26, 58 26, 58 44 L58 52" fill="none" stroke="#FFFDFB" stroke-width="12" stroke-linecap="round"/>
+      <path d="M32 102 L32 44 C32 26, 58 26, 58 44 L58 52" fill="none" stroke="#B91C2C" stroke-width="12" stroke-linecap="round" stroke-dasharray="8 10"/>
+    </svg>
+
+    <!-- Estrellas de Belén / destellos navideños dorados -->
+    <svg viewBox="0 0 80 80" class="absolute top-1/3 left-8 sm:left-16 w-10 h-10 opacity-45" style="animation: bokehFloat2 8s ease-in-out infinite;">
+      <path d="M40 4 L46 34 L76 40 L46 46 L40 76 L34 46 L4 40 L34 34 Z" fill="#E9D18B"/>
+      <circle cx="40" cy="40" r="5" fill="#FFFDFB"/>
+    </svg>
+
+    <svg viewBox="0 0 80 80" class="absolute top-1/4 right-10 sm:right-24 w-9 h-9 opacity-40" style="animation: bokehFloat1 9s ease-in-out 1.2s infinite;">
+      <path d="M40 4 L46 34 L76 40 L46 46 L40 76 L34 46 L4 40 L34 34 Z" fill="#D4AF37"/>
+    </svg>
+
+    <svg viewBox="0 0 80 80" class="hidden sm:block absolute bottom-1/3 left-14 w-11 h-11 opacity-35" style="animation: bokehFloat1 10s ease-in-out 2.2s infinite;">
+      <path d="M40 4 L46 34 L76 40 L46 46 L40 76 L34 46 L4 40 L34 34 Z" fill="#E9D18B"/>
+    </svg>
+
+    <!-- Regalos navideños con lazo dorado en las esquinas inferiores -->
+    <svg viewBox="0 0 110 110" class="hidden sm:block absolute bottom-8 left-6 w-20 h-20 opacity-45" style="animation: bokehFloat2 11s ease-in-out infinite;">
+      <rect x="20" y="42" width="70" height="54" rx="6" fill="#8C2730" stroke="#E9D18B" stroke-width="2"/>
+      <rect x="16" y="32" width="78" height="14" rx="4" fill="#A62E38" stroke="#E9D18B" stroke-width="2"/>
+      <rect x="49" y="32" width="12" height="64" fill="#D4AF37"/>
+      <path d="M55 32 C42 16, 26 24, 42 32 Z" fill="#E9D18B"/>
+      <path d="M55 32 C68 16, 84 24, 68 32 Z" fill="#E9D18B"/>
+    </svg>
+
+    <svg viewBox="0 0 110 110" class="hidden sm:block absolute bottom-8 right-6 w-20 h-20 opacity-45" style="animation: bokehFloat1 12s ease-in-out 1.5s infinite;">
+      <rect x="20" y="42" width="70" height="54" rx="6" fill="#1B4332" stroke="#E9D18B" stroke-width="2"/>
+      <rect x="16" y="32" width="78" height="14" rx="4" fill="#2D6A4F" stroke="#E9D18B" stroke-width="2"/>
+      <rect x="49" y="32" width="12" height="64" fill="#F472B6"/>
+      <path d="M55 32 C42 16, 26 24, 42 32 Z" fill="#F9A8D4"/>
+      <path d="M55 32 C68 16, 84 24, 68 32 Z" fill="#F9A8D4"/>
+    </svg>
+
+    <!-- Arbolitos de Navidad minimalistas con estrella en la parte baja -->
+    <svg viewBox="0 0 120 150" class="hidden lg:block absolute bottom-6 left-32 w-24 h-28 opacity-35">
+      <polygon points="60,18 28,64 92,64" fill="#2D6A4F" stroke="#E9D18B" stroke-width="1.5"/>
+      <polygon points="60,44 20,98 100,98" fill="#1B4332" stroke="#E9D18B" stroke-width="1.5"/>
+      <polygon points="60,72 14,128 106,128" fill="#132A1E" stroke="#E9D18B" stroke-width="1.5"/>
+      <rect x="51" y="128" width="18" height="16" rx="2" fill="#947318"/>
+      <polygon points="60,4 63,12 72,12 65,17 68,25 60,20 52,25 55,17 48,12 57,12" fill="#FBBF24"/>
+      <circle cx="48" cy="56" r="3.5" fill="#EF4444"/>
+      <circle cx="72" cy="84" r="3.5" fill="#F472B6"/>
+      <circle cx="42" cy="112" r="3.5" fill="#FBBF24"/>
+      <circle cx="78" cy="114" r="3.5" fill="#EF4444"/>
+    </svg>
+
+    <svg viewBox="0 0 120 150" class="hidden lg:block absolute bottom-6 right-32 w-24 h-28 opacity-35">
+      <polygon points="60,18 28,64 92,64" fill="#2D6A4F" stroke="#E9D18B" stroke-width="1.5"/>
+      <polygon points="60,44 20,98 100,98" fill="#1B4332" stroke="#E9D18B" stroke-width="1.5"/>
+      <polygon points="60,72 14,128 106,128" fill="#132A1E" stroke="#E9D18B" stroke-width="1.5"/>
+      <rect x="51" y="128" width="18" height="16" rx="2" fill="#947318"/>
+      <polygon points="60,4 63,12 72,12 65,17 68,25 60,20 52,25 55,17 48,12 57,12" fill="#FBBF24"/>
+      <circle cx="68" cy="54" r="3.5" fill="#F472B6"/>
+      <circle cx="46" cy="86" r="3.5" fill="#FBBF24"/>
+      <circle cx="76" cy="112" r="3.5" fill="#EF4444"/>
+      <circle cx="40" cy="115" r="3.5" fill="#F472B6"/>
+    </svg>
+
+    <!-- Muérdago / hojas de acebo con bayas rojas en el centro lateral -->
+    <svg viewBox="0 0 90 90" class="hidden md:block absolute bottom-1/2 left-6 w-14 h-14 opacity-40">
+      <ellipse cx="32" cy="48" rx="18" ry="9" transform="rotate(-30 32 48)" fill="#2D6A4F" stroke="#E9D18B" stroke-width="1.2"/>
+      <ellipse cx="58" cy="48" rx="18" ry="9" transform="rotate(30 58 48)" fill="#2D6A4F" stroke="#E9D18B" stroke-width="1.2"/>
+      <circle cx="45" cy="48" r="4.5" fill="#DC2626"/>
+      <circle cx="40" cy="54" r="4" fill="#EF4444"/>
+      <circle cx="50" cy="54" r="4" fill="#B91C1C"/>
+    </svg>
+
+    <svg viewBox="0 0 90 90" class="hidden md:block absolute bottom-1/2 right-6 w-14 h-14 opacity-40">
+      <ellipse cx="32" cy="48" rx="18" ry="9" transform="rotate(-30 32 48)" fill="#2D6A4F" stroke="#E9D18B" stroke-width="1.2"/>
+      <ellipse cx="58" cy="48" rx="18" ry="9" transform="rotate(30 58 48)" fill="#2D6A4F" stroke="#E9D18B" stroke-width="1.2"/>
+      <circle cx="45" cy="48" r="4.5" fill="#DC2626"/>
+      <circle cx="40" cy="54" r="4" fill="#EF4444"/>
+      <circle cx="50" cy="54" r="4" fill="#B91C1C"/>
+    </svg>
+  </div>
+  <canvas
+    id="snowCanvas"
+    class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-85"
+  ></canvas>
+
+  <div
+    id="toastContainer"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none transition-all duration-300 opacity-0 translate-y-4"
+  >
+    <div
+      class="bg-burgundy-800/95 backdrop-blur-md border border-gold-400/50 text-cream-50 px-5 py-3 rounded-full shadow-2xl flex items-center gap-2.5 text-sm font-medium"
+    >
+      <span id="toastIcon">✨</span>
+      <span id="toastMessage">Aún no es tiempo</span>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20">
+    <nav class="flex flex-wrap items-center justify-between gap-4 mb-10">
+      <div
+        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-pine-950/60 border border-gold-400/25 text-xs text-cream-200"
+      >
+        <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+        <span id="progressText">0 de 24 sobres abiertos</span>
+      </div>
+
+      <button
+        id="musicToggleBtn"
+        type="button"
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pine-950/70 hover:bg-burgundy-800/80 border border-gold-400/30 text-cream-100 text-xs sm:text-sm transition-all duration-300 shadow-md"
+        aria-label="Activar o desactivar melodía navideña"
+      >
+        <svg
+          id="musicIconOff"
+          class="w-4 h-4 text-gold-400"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"
+          />
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"
+          />
+        </svg>
+        <svg
+          id="musicIconOn"
+          class="w-4 h-4 text-gold-400 hidden animate-pulse"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"
+          />
+        </svg>
+        <span id="musicBtnLabel">Melodía navideña: Apagada</span>
+      </button>
+
+      <div
+        class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-full bg-pine-950/70 border border-gold-400/25 text-cream-100 text-xs"
+      >
+        <label for="musicVolumeSlider" class="text-gold-300 font-medium select-none">
+          Volumen
+        </label>
+        <input
+          id="musicVolumeSlider"
+          type="range"
+          min="0"
+          max="100"
+          value="45"
+          class="w-24 accent-[#D4AF37] cursor-pointer"
+          aria-label="Volumen de la melodía navideña"
+        />
+        <span id="musicVolumeValue" class="w-9 text-right text-cream-200 tabular-nums">45%</span>
+      </div>
+    </nav>
+
+    <header class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+      <div
+        class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-burgundy-800/70 border border-gold-400/30 text-gold-300 text-xs tracking-widest uppercase mb-5 shadow-sm"
+      >
+        <span>✦</span>
+        <span>Diciembre • Cartas que te podrian alegrar el dia, para mi persona especial</span>
+        <span>✦</span>
+      </div>
+
+      <h1
+        id="calendarTitle"
+        class="font-serif text-3xl sm:text-5xl font-semibold text-cream-50 tracking-tight leading-tight mb-5"
+      >
+        24 Días para recordarte lo bonito que podemos ser tu y yo
+      </h1>
+
+      <p
+        id="calendarSubtitle"
+        class="font-bodySerif text-base sm:text-lg text-cream-200/90 leading-relaxed whitespace-pre-line text-left sm:text-center"
+      >Hola, niña. ❤️
+
+Quise hacerte este detalle especial: un mini calendario de Adviento. En cada día encontrarás una carta, como el año pasado, solo que esta vez quise agregarle muchas más cositas y, sobre todo, intentar plasmar en cada una un poquito de todos los sentimientos que tengo por ti.
+
+Me acordé de que me dijiste que querías empezar a leer y pensé: ¿qué mejor manera de hacerlo que leyendo unas cuantas cartas escritas con mucho amor?
+
+Quiero que cada día tengas algo bonito que descubrir, algo que te saque una sonrisa, te haga sentir querida o simplemente te recuerde lo especial que eres para mí.
+
+También quiero ser sincero contigo. Sé que últimamente no he sido una buena persona y que he cambiado mucho por diferentes circunstancias. Quizás he dejado de lado algunas cosas que antes me caracterizaban y he cometido errores que han podido hacerte olvidar un poquito al chico del que te enamoraste. Pero si todavía queda algo de ese Samuel que un día te hizo sentir tantas cosas bonitas, quiero que puedas encontrarlo en este calendario.
+
+Quizás no he sido el mejor novio en muchas cosas, pero hay algo que tú misma me dijiste que era una de mis mayores fortalezas: mis detalles únicos para mi persona única. Y quiero volver a apoyarme en esa fortaleza. Quiero utilizarla para hacerte sentir especial, para recordarte lo importante que eres para mí y, sobre todo, para demostrarte que todavía queda algo de ese chico que te enamoró.
+
+No pretendo que unas cuantas cartas cambien las cosas ni que borren lo que ha pasado. Simplemente quiero que cada una sea una pequeña muestra de cariño, de lo que siento y de las ganas que tengo de volver a compartir contigo esos detalles que quizás hemos ido perdiendo.
+
+Espero que disfrutes cada cartita y cada pequeño detalle que preparé para ti. Los hice pensando en ti, con muchísimo cariño y con todas las ganas de hacerte sentir especial.
+
+Te amo muchísimo, niña</p>
+
+      <div class="flex items-center justify-center gap-3 mt-7 text-gold-400/70">
+        <span class="h-px w-16 bg-gradient-to-r from-transparent to-gold-400/60"></span>
+        <span class="text-sm">❄</span>
+        <span class="h-px w-16 bg-gradient-to-l from-transparent to-gold-400/60"></span>
+      </div>
+
+      <div
+        class="mt-6 inline-flex flex-col sm:flex-row items-center gap-4 px-5 py-4 rounded-2xl bg-pine-950/70 border border-gold-400/35 text-cream-200/95 text-xs sm:text-sm shadow-md"
+      >
+        <div class="w-28 h-28 sm:w-32 sm:h-32 shrink-0 flex items-center justify-center rounded-2xl bg-cream-50 border-2 border-gold-400/60 shadow-lg p-1.5 overflow-hidden">
+          <svg viewBox="0 0 180 140" class="w-full h-full" role="img" aria-label="Cabeza de Snoopy con gorrito navideño mandando besitos con dos corazones rosados">
+            <defs>
+              <style>
+                @keyframes pinkHeartFloat {
+                  0%, 100% { transform: translateY(0px) scale(1); opacity: 0.92; }
+                  50% { transform: translateY(-4px) scale(1.08); opacity: 1; }
+                }
+                .pink-heart-1 {
+                  animation: pinkHeartFloat 2.4s ease-in-out infinite;
+                  transform-origin: 136px 52px;
+                }
+                .pink-heart-2 {
+                  animation: pinkHeartFloat 2.8s ease-in-out 0.6s infinite;
+                  transform-origin: 155px 34px;
+                }
+              </style>
+            </defs>
+
+            <!-- Sombra suave en el fondo crema -->
+            <ellipse cx="74" cy="118" rx="44" ry="8" fill="#E6D5C8" opacity="0.65"/>
+
+            <!-- Cabeza y hocico de Snoopy (estilo clásico limpio) -->
+            <!-- Cabeza redondeada -->
+            <path
+              d="M36 74 C34 46, 56 32, 78 36 C92 38, 100 47, 102 58 L122 61 C128 62, 130 68, 126 73 C122 77, 110 78, 98 78 C95 96, 80 108, 62 108 C45 108, 37 93, 36 74 Z"
+              fill="#FFFFFF"
+              stroke="#132A1E"
+              stroke-width="3.2"
+              stroke-linejoin="round"
+            />
+
+            <!-- Nariz negra icónica al final del hocico -->
+            <ellipse cx="125" cy="66.5" rx="5.2" ry="4" fill="#132A1E"/>
+
+            <!-- Ojo feliz/guiñando y boquita mandando besito -->
+            <path d="M84 57 Q89 53.5 94 57" fill="none" stroke="#132A1E" stroke-width="2.8" stroke-linecap="round"/>
+            <path d="M115 70.5 C117.5 69.5, 119 71.5, 116.5 73 C119 74.5, 117.5 76.5, 115 75.5" fill="none" stroke="#132A1E" stroke-width="2.4" stroke-linecap="round"/>
+
+            <!-- Oreja negra clásica de Snoopy -->
+            <path
+              d="M52 54 C40 56, 35 72, 42 86 C46 93, 55 92, 58 84 C61 75, 60 61, 52 54 Z"
+              fill="#132A1E"
+            />
+
+            <!-- Gorrito navideño rojo con borde y pompón blancos -->
+            <path
+              d="M44 43 C52 18, 86 14, 104 32 C109 37, 112 42, 114 45 L44 43 Z"
+              fill="#B91C2C"
+              stroke="#132A1E"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <!-- Pompón del gorro -->
+            <circle cx="116" cy="43" r="8.5" fill="#FFFFFF" stroke="#132A1E" stroke-width="2.8"/>
+            <!-- Franja blanca mullida del gorrito -->
+            <rect x="40" y="40" width="60" height="12" rx="6" fill="#FFFFFF" stroke="#132A1E" stroke-width="2.8"/>
+
+            <!-- Corazón rosado 1 al lado de Snoopy -->
+            <g class="pink-heart-1">
+              <path
+                d="M136 59 C136 59, 125 51.5, 125 44.5 C125 40.5, 128.2 37.5, 132 37.5 C134.3 37.5, 135.5 38.8, 136 40 C136.5 38.8, 137.7 37.5, 140 37.5 C143.8 37.5, 147 40.5, 147 44.5 C147 51.5, 136 59, 136 59 Z"
+                fill="#F472B6"
+                stroke="#9D174D"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </g>
+
+            <!-- Corazón rosado 2 más arriba al lado -->
+            <g class="pink-heart-2">
+              <path
+                d="M155 41 C155 41, 147.5 35.8, 147.5 31 C147.5 28.2, 149.7 26, 152.3 26 C153.9 26, 154.7 26.9, 155 27.8 C155.3 26.9, 156.1 26, 157.7 26 C160.3 26, 162.5 28.2, 162.5 31 C162.5 35.8, 155 41, 155 41 Z"
+                fill="#F9A8D4"
+                stroke="#BE185D"
+                stroke-width="1.9"
+                stroke-linejoin="round"
+              />
+            </g>
+          </svg>
+        </div>
+        <p class="font-bodySerif italic text-left">
+          “La Navidad es hacer feliz a quien amas, con calma y sin prisas.” — <span class="not-italic text-gold-300 font-sans text-xs">Snoopy navideño</span>
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <div
+        id="adventGrid"
+        class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 sm:gap-5"
+      ></div>
+    </main>
+
+    <footer
+      class="mt-16 pt-8 border-t border-gold-400/15 flex flex-col sm:flex-row items-center justify-center gap-4 text-xs text-cream-300/75"
+    >
+      <p class="font-bodySerif italic text-center sm:text-left">
+        Hecho con amor, y buenos deseos.
+      </p>
+    </footer>
+  </div>
+
+  <!-- MODAL TIPO CARTA NAVIDEÑA EXTENSA -->
+  <div
+    id="dayModal"
+    class="fixed inset-0 z-40 hidden items-center justify-center p-4 sm:p-6 bg-pine-950/80 backdrop-blur-sm transition-opacity duration-300"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div
+      id="modalCard"
+      class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto custom-scroll paper-texture text-pine-900 rounded-2xl shadow-2xl border-2 border-gold-400/60 p-6 sm:p-10 letter-modal-enter"
+    >
+      <div class="flex items-start justify-between gap-4 mb-5">
+        <div class="flex items-center gap-3">
+          <div
+            class="w-11 h-11 rounded-full bg-burgundy-800 text-gold-300 border-2 border-gold-400/70 shadow-md flex items-center justify-center font-serif font-bold text-lg shrink-0"
+          >
+            <span id="modalDayBadge">1</span>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span
+                id="modalCategoryLabel"
+                class="block text-xs font-semibold uppercase tracking-wider text-burgundy-800"
+              >
+                Carta • 1 de Diciembre
+              </span>
+              <span
+                id="modalLengthBadge"
+                class="text-[11px] px-2 py-0.5 rounded-full bg-cream-200 text-pine-800 font-medium"
+              >
+                Carta extensa
+              </span>
+            </div>
+            <h2
+              id="modalTitle"
+              class="font-serif text-xl sm:text-2xl font-bold text-pine-950 leading-snug mt-0.5"
+            >
+              Título del día
+            </h2>
+          </div>
+        </div>
+
+        <button
+          id="closeModalBtn"
+          type="button"
+          class="p-2 rounded-full text-pine-800/70 hover:text-burgundy-800 hover:bg-cream-200/80 transition-colors"
+          aria-label="Cerrar carta"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div class="h-px w-full bg-gradient-to-r from-gold-400/60 via-burgundy-800/30 to-transparent mb-6"></div>
+
+      <div class="space-y-6">
+        <p
+          id="modalMessage"
+          class="font-bodySerif text-base sm:text-[17px] text-pine-900/95 leading-[1.85] whitespace-pre-line"
+        >
+          Aquí va el mensaje principal...
+        </p>
+
+        <div id="modalPhotoSection" class="hidden pt-2 pb-1 flex justify-center">
+          <figure class="polaroid-frame max-w-xs sm:max-w-sm w-full rounded-sm">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-cream-200 rounded-xs">
+              <img
+                id="modalPhotoImg"
+                src=""
+                alt="Recuerdo especial"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/600x450/1B4332/FDF8F5?text=Nuestro+Recuerdo+%E2%9C%A8'"
+              />
+            </div>
+            <figcaption
+              id="modalPhotoCaption"
+              class="mt-3 text-center font-bodySerif italic text-sm text-pine-800"
+            >
+              Pie de foto
+            </figcaption>
+          </figure>
+        </div>
+
+        <div
+          id="modalSongSection"
+          class="hidden rounded-xl bg-pine-900 text-cream-50 p-4 border border-gold-400/40 shadow-md"
+        >
+          <div class="flex items-center gap-3.5">
+            <div
+              class="w-12 h-12 rounded-lg bg-burgundy-800 border border-gold-400/40 flex items-center justify-center text-gold-300 shrink-0"
+            >
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"
+                />
+              </svg>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="text-[11px] uppercase tracking-wider text-gold-300 font-semibold">
+                Canción del día
+              </p>
+              <h4 id="modalSongTitle" class="font-serif font-semibold text-base truncate">
+                Nombre de la canción
+              </h4>
+              <p id="modalSongArtist" class="text-xs text-cream-300 truncate">Artista</p>
+            </div>
+            <a
+              id="modalSongLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-3.5 py-2 rounded-full bg-gold-400 hover:bg-gold-300 text-pine-950 font-semibold text-xs transition-colors shrink-0"
+            >
+              Escuchar ↗
+            </a>
+          </div>
+          <p
+            id="modalSongNote"
+            class="mt-3 pt-2.5 border-t border-cream-50/10 text-xs font-bodySerif italic text-cream-200/90"
+          >
+            Nota sobre por qué elegí esta canción...
+          </p>
+        </div>
+
+        <div
+          id="modalVoucherSection"
+          class="hidden relative rounded-xl bg-gradient-to-br from-burgundy-800 to-burgundy-900 text-cream-50 p-5 border-2 border-dashed border-gold-400/80 shadow-lg"
+        >
+          <div class="flex items-center justify-between text-xs text-gold-300 uppercase tracking-widest mb-1.5">
+            <span>🎟 Vale Especial</span>
+            <span>Sin fecha de caducidad</span>
+          </div>
+          <h4 id="modalVoucherTitle" class="font-serif text-lg sm:text-xl font-bold text-cream-50 mb-1">
+            Vale por un café sin prisa
+          </h4>
+          <p id="modalVoucherDesc" class="text-xs sm:text-sm text-cream-200/90 font-bodySerif">
+            Descripción del vale...
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-cream-300/80 flex items-center justify-between">
+        <span class="font-bodySerif italic text-sm text-pine-800/80">
+          Con cariño, siempre.
+        </span>
+        <button
+          id="modalDoneBtn"
+          type="button"
+          class="px-5 py-2.5 rounded-full bg-pine-800 hover:bg-pine-900 text-cream-50 text-sm font-medium transition-colors shadow-sm"
+        >
+          Guardar este recuerdo ✨
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CONFIG = {
+      targetMonth: 11,
+      simulatedDayOfDecember: null,
+      storageKey: 'adviento_navidad_cartas_largas_v1',
+    };
+
+    const adventDays = [
+      {
+            "day": 1,
+            "category": "Agradecimiento",
+            "title": "Gracias por coincidir conmigo",
+            "message": "Hoy es primero de diciembre y comienza un mes en el que, más que nunca, debemos aprender a agradecer por las cosas bonitas que tenemos y por las personas que hacen parte de nuestra vida. Y, por supuesto, no podía comenzar este calendario sin dedicarte unas palabras de agradecimiento.\n\nSé que lo nuestro ha sido toda una montaña rusa. Hemos tenido momentos en los que parece que nos amamos más que nunca y otros en los que ni siquiera sabemos cómo entendernos. No somos perfectos, nos hemos equivocado y, aunque a veces no hayamos sabido cómo cuidar el corazón del otro, creo que ambos hemos amado a nuestra manera y hemos demostrado lo mucho que podemos llegar a sentir.\n\nSé que, mientras lees este calendario, quizás te preguntes cómo puedo ser dos tipos de persona: alguien que en ocasiones ha sido tan grosero contigo y que ha llegado a decir cosas que te han lastimado, y al mismo tiempo alguien que ahora se sienta a escribirte cartas tan cursis como esta. Y créeme que también me lo he preguntado.\n\nNo quiero que pienses que por escribirte cosas bonitas estoy olvidando las veces en las que no he sabido tratarte como mereces, ni que estas palabras pretenden hacer desaparecer lo que ha pasado. Simplemente creo que dentro de mí todavía existe ese lado que disfruta hacerte detalles, escribirte cositas bonitas, consentirte y buscar cualquier excusa para sacarte una sonrisa. Quizás últimamente no he sabido demostrarlo de la mejor manera, pero no quiero que esa parte de mí se pierda.\n\nSé que las palabras son bonitas, pero también sé que lo verdaderamente importante es acompañarlas con acciones. Por eso quiero que este calendario sea mucho más que un montón de cartas cursis; quiero que sea una pequeña muestra de lo que todavía puedo construir contigo y de las cosas bonitas que quiero volver a demostrarte.\n\nPor eso, hoy quiero agradecerte por tu compañía, por cada momento que hemos compartido, por las risas, las conversaciones, los abrazos, los besitos y hasta por esas pequeñas bobadas que terminan convirtiéndose en recuerdos que guardo con mucho cariño. Gracias por haberme permitido conocer tantas partes de ti y por dejarme compartir tantos pedacitos de tu vida.\n\nHay algo que particularmente me encanta de ti, y es cuando te comportas como una niña chiquita conmigo. Esos momentos en los que te pones tierna, haces tus bobaditas, buscas cariño o simplemente dejas salir ese lado tan dulce que tienes. No sé cómo explicarlo, pero en esos instantes te imagino como una bolita toda chiquitita que quisiera guardar entre mis brazos y cuidar muchísimo. Porque, aunque a veces el mundo pueda ser complicado contigo, yo veo en ti un corazón muy bonito, sensible y puro, que merece recibir mucho amor, paciencia y ternura.\n\nMe encanta poder conocer esa versión de ti, esa que quizás no todo el mundo tiene la oportunidad de ver. Me gusta cuando puedes ser tú sin tener que aparentar nada, cuando eres consentida, juguetona y cuando dejas que te cuide un poquito. Ojalá nunca sientas que tienes que esconder esa parte de ti, porque es una de las muchas cosas que me hacen quererte tanto.\n\nTambién quiero agradecerte por las veces que has tenido paciencia conmigo, por las oportunidades, por los momentos en los que has decidido compartir tu tiempo conmigo y por todo lo que, de una u otra manera, me has enseñado. No quiero dar por sentado ninguno de esos detalles, porque sé que tenerte en mi vida ha sido algo muy valioso.\n\nY si algo quiero para este diciembre es que no nos olvidemos de agradecer por lo bonito que hemos vivido, que aprendamos de lo difícil y que podamos volver a encontrar motivos para sonreír juntos.\n\nAsí que hoy, primer día de este pequeño calendario, quiero que sepas que estoy agradecido por ti, por tu existencia y por haber coincidido contigo entre tantas personas en este mundo.\n\nTe amo, mi niña chiquita. Cuando te sientas sola, recuerda lo especial que eres para mí ❤️",
+            "photo": null,
+            "photoCaption": null,
+            "song": {
+                  "title": "Yellow",
+                  "artist": "Coldplay",
+                  "url": "https://open.spotify.com/search/Yellow%20Coldplay",
+                  "note": "Para abrir diciembre con una luz suave y tranquila."
+            },
+            "voucher": null
+      },
+      {
+            "day": 2,
+            "category": "Recuerdo",
+            "title": "Pequeños logros, grandes recuerdos",
+            "message": "Mi niña:\n\nHoy quiero que nos devolvamos un poquito en el tiempo, específicamente a ese día en el que fuimos a Monserrate. \n\nQué bonito recuerdo, ¿no? A veces me pongo a pensar en todos los lugares que hemos visitado y en cómo algunos terminan teniendo un significado mucho más grande por la persona con la que los compartimos. Y para mí, ese día es uno de ellos.\n\nRecuerdo que no solamente estábamos visitando un lugar bonito, también estábamos creando otro pedacito de nuestra historia. Me gusta mirar esta foto y recordar que estuvimos ahí, que compartimos ese momento y que, entre tantas personas que seguramente estaban haciendo sus propios planes, nosotros teníamos el nuestro.\n\n¿Sabes algo? En salidas como esa es cuando más me he mentalizado a llegar a viejito a tu lado. No sé cómo explicarlo, pero me hace sentir demasiado especial poder descubrir cosas nuevas contigo, conocer lugares, vivir experiencias y conseguir pequeños logros juntos. Porque sí, quizás para otras personas subir Monserrate no sea la gran cosa, pero para mí tiene un significado muy bonito: lo hicimos juntos. Estuvimos cansados, seguramente hubo momentos en los que nuestras piernas ya no querían seguir, pero aun así llegamos hasta arriba. Y eso me encanta, porque me hace pensar en todas esas pequeñas metas que podemos cumplir cuando compartimos el camino.\n\nMe gusta imaginar que algún día, cuando seamos mucho más viejitos, podremos mirar fotografías como esta y recordar todas las aventuras que vivimos. Quizás nos riamos de lo cansados que estábamos, de las bobaditas que hicimos o de cualquier cosa que haya pasado ese día. Y qué bonito sería poder decir, te acuerdos de esto?\n\n¿Sabes qué es lo bonito de guardar fotografías? Que a veces uno solamente ve una imagen, pero detrás de ella hay un montón de cosas que no aparecen en la foto: las conversaciones, las risas, las miradas, las bobaditas que dijimos, la arepuela que se me rompiste jsjsjs, fue muy tierno aunque no te lo niego que me dio un poquito de pena, pero me sentia tranquilo de voltear y ver que tu estabas, haciendo esa carita despues de verla toda partida en el piso, fue muy tierno.\n\nMe gusta tener recuerdos así contigo, porque me recuerdan que nuestra historia no está hecha solamente de días difíciles o de momentos en los que no supimos entendernos. También está llena de experiencias bonitas, de lugares que conocimos juntos y de momentos en los que simplemente disfrutamos estar el uno con el otro.\n\nY aunque no puedo volver a ese día para vivirlo exactamente de la misma manera, sí puedo conservarlo con muchísimo cariño. Espero que cuando veas esta fotografía también recuerdes algo bonito y que, por un ratito, puedas volver a sentir esa felicidad de aquel día.\n\nQuién sabe cuántos lugares nos falten por conocer, cuántas fotografías nos falten por tomar y cuántas historias nos falten por contar. Yo espero que sean muchísimas.\n\nPor ahora, quería regalarte este pequeño recuerdo y recordarte que hay momentos contigo que siempre voy a guardar en un lugar muy especial de mi corazón.\n\nTe amo.",
+            "photo": "fotos/dia2.jpeg",
+            "photoCaption": "Monserrate — pequeños logros, grandes recuerdos ❤️",
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 3,
+            "category": "Aprender a sanar",
+            "title": "Aprender a sanar",
+            "message": "Hoy quiero que hagamos algo diferente. Los primeros días hemos recordado cosas bonitas, momentos que me hacen sonreír y recuerdos que guardo con muchísimo cariño. Pero creo que también es importante hablar de aquellas cosas que no fueron tan bonitas, porque, aunque me encante recordar lo felices que hemos sido, no podemos hacer como si todo hubiera estado bien.\n\nCreo que uno de nuestros mayores problemas fue precisamente ese: muchas veces no supimos resolver las cosas. Dejábamos pasar situaciones, guardábamos sentimientos, nos lastimábamos y, cuando menos lo pensábamos, volvíamos a tener el mismo problema. Poco a poco fuimos perdiendo detalles, costumbres y esas pequeñas cosas que antes hacían que nuestra relación se sintiera tan especial.\n\nY quiero pedirte perdón por mi parte en todo eso. Perdóname por haber cambiado tanto, por las veces en las que fui grosero contigo, por mi inmadurez y por no haber sabido escucharte cuando lo que necesitabas era simplemente que te entendiera. Perdóname por no haber sabido reconocer muchas veces qué necesitabas para sentirte amada, por no haber tenido la paciencia que merecías y por hacerte sentir de maneras que nunca debiste experimentar conmigo.\n\nHay muchas cosas que todavía recuerdo y que, cuando las pienso, me hacen sentir mal. No solamente por lo que pasó, sino porque también recuerdo cómo era antes, las cosas que disfrutaba hacer por ti y esos pequeños detalles que poco a poco fui dejando de lado. Cambié muchas cosas de mí y algunas de ellas terminaron alejándome incluso de aquello que me hacía feliz.\n\nSé que no todo ha sido responsabilidad mía y que ambos nos hemos hecho daño. No quiero señalarte ni hacerte sentir culpable por nada. Simplemente quiero reconocer que los dos hemos tenido heridas que quizás nunca nos sentamos a escuchar de verdad. Y creo que merecemos, al menos, la oportunidad de hablar de ellas sin atacarnos, sin competir por quién sufrió más y sin intentar tener siempre la razón.\n\nA pesar de todo, hay algo que me gusta recordar: muchas veces, incluso después de los momentos difíciles, nos elegimos. Seguíamos buscando la manera de hablar, de entendernos y de encontrar una solución. Quizás no siempre lo hicimos de la mejor manera, pero me gusta pensar que en algún momento los dos estuvimos dispuestos a intentarlo.\n\nY bueno, hoy no te dejé una canción, una fotografía ni un recuerdo como en los días anteriores. Hoy quise regalarte algo un poquito diferente: un cupón para tomarnos algo juntos jeje, es algo creativo, Pero detrás de este pequeño cupón hay una idea que me gustaría compartir contigo.\n\nMe encantaría que, cuando te sientas lista y si también lo deseas, podamos sentarnos a tomar algo, como cuando tomabamos malteadas y hablar tranquilamente y darnos la oportunidad de perdonarnos genuinamente, Sin presiones, sin reproches y sin tener que fingir que nada pasó. Me gustaría que pudiéramos hacer algo parecido a aquella vez en la que escribimos todo lo malo en un papel y decidimos dejarlo atrás.\n\nQuizás esta vez podríamos hacerlo de nuevo, pero entendiendo que dejar algo atrás no significa olvidarlo, sino aprender de ello para no volver a lastimarnos de la misma manera.\n\nNo quiero que este cupón sea una obligación ni que sientas que tienes que utilizarlo. Quiero que sea una invitación para cuando tu corazón esté dispuesto y tengas ganas de compartir ese momento conmigo.\n\nPorque, aunque me encanta recordar todas las cosas bonitas que hemos vivido, también quiero aprender a hablar contigo de las que nos dolieron. No quiero que sigamos acumulando silencios donde deberían existir conversaciones.\n\nPerdóname por las veces en las que no supe cuidar lo que teníamos. Y gracias por todos esos momentos en los que, a pesar de las dificultades, todavía encontramos motivos para elegirnos.\n\nTe amo",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": {
+                  "title": "Cupón para una malteada o un helado",
+                  "description": "Una invitación sin presiones para sentarnos con calma a disfrutar una malteada o un helado, conversar desde el corazón y darnos la oportunidad de sanar cuando tú te sientas lista."
+            }
+      },
+      {
+            "day": 4,
+            "category": "Eso y Más",
+            "title": "Eso y Más",
+            "message": "Hoy quiero dedicarte este día a algo que quizás parece pequeño, pero que tiene un significado especial: una canción. Y no cualquier canción, sino una que sé que te gusta mucho: \"Eso y más\".\n\nMe acuerdo que esa canción la conocí porque te gusta a ti y hoy siento que es la canción que describe perfectamente lo que he llegado a sentir por ti. Cuando la escucho, lo único que puedo recordar es a ti, sonriendo, y esa canción me alegra. Me gusta escuchar una melodía porque nos gusta cómo suena, corazón, porque siento que es tan romántica, y aunque no lo creas, no he dejado de ser un cursi. Esa canción me hace sentir algo bonito, y es una canción que me recuerda lo mucho que te amo. Algunas canciones terminan recordándonos a alguien, y creo que esta es la que más me recuerda a ti.\n\n¿Sabes? Me gusta recordar esas pequeñas cosas que me cuentas: tus canciones favoritas, las cosas que te hacen reír, lo que disfrutas escuchar y hasta esas bobaditas. Cuando me cuentas algo que te gusta tan concentrada, yo también me intereso en conocerte, en ver y escuchar lo que te gusta, como cuando me hablas de Harry Potter y me puse a verlo contigo sjsj, o cuando me hablas de tu carrera y te ves tan interesada que me dan ganas de estudiarla y entender qué me dices, porque muchas veces no entiendo, pero me hace feliz ver esas cosas que a ti te alegran la vida. Me gusta conocer tus gustos, descubrir qué te hace feliz y aprender un poquito más de esa personita tan especial que eres.\n\nQuizás no siempre te lo digo, pero disfruto mucho cuando compartes conmigo las cosas que te gustan. Me encanta cuando te emocionas hablando de algo, cuando quieres mostrarme una canción o cuando simplemente quieres que escuche algo porque para ti tiene un significado. Son esos pequeños momentos los que me permiten conocerte de una manera diferente.\n\nTambién quiero decirte que me gusta mucho la idea de que podamos seguir descubriendo música juntos. Imagino que todavía nos faltan muchas canciones por escuchar, muchas que terminaremos dedicándonos y otras que, sin quererlo, se convertirán en recuerdos de algún momento de nuestra historia.\n\nY hoy quiero que escuches esta canción y que disfrutes de ella. No quiero quitarle el significado que tiene para ti; al contrario, quiero que sepas que también me gusta porque sé que es una de esas cositas que forman parte de ti y por eso quiero aprovechar y dedicártela: que cuando la escuches también sientas lo que esa canción me hace sentir por ti.\n\nYo quiero seguir conociendo esas pequeñas cosas tuyas, mi niña. Quiero seguir descubriendo tus canciones favoritas, tus gustos nuevos, y todas esas versiones de ti que todavía me faltan por conocer.\n\nAsí que hoy te regalo esta canción, aunque realmente no sea mía para regalarte, porque ya era tuya desde antes. Solo quería acompañarla con unas palabras y recordarte que hay muchas cosas de ti que guardo con cariño, incluso aquellas que quizás piensas que olvido.\n\nTe amo, niña. Y espero que cuando escuches, tengas un motivo más para sonreír.",
+            "photo": null,
+            "photoCaption": null,
+            "song": {
+                  "title": "Eso y Más",
+                  "artist": "Joan Sebastian",
+                  "url": "https://open.spotify.com/search/Eso%20y%20Mas%20Joan%20Sebastian",
+                  "note": "Porque ya era tuya desde antes, y hoy es la canción que más me recuerda a ti."
+            },
+            "voucher": null
+      },
+      {
+            "day": 5,
+            "category": "Recuerdo",
+            "title": "Lo bonito de lo cotidiano",
+            "message": "Hoy quiero hablarte de algo que, aunque parezca sencillo, significa mucho para mí: esos momentos en los que no teníamos que hacer nada extraordinario para pasarla bonito.\n\nA veces me pongo a recordar nuestras tardes, las conversaciones que se alargaban sin darnos cuenta, los arrunchis, las risas por cualquier cosa y esos momentos en los que simplemente disfrutábamos de estar juntos. Y es que, si te soy sincero, muchas veces no necesitaba que hiciéramos algo especial. Me bastaba con tenerte al lado.\n\nMe gustaba poder hablar contigo de cualquier cosa, incluso de los temas más absurdos, pasar de una conversación seria a reírnos por una tontería, ver cómo tienes tantas cosas y que había mucho más dentro de ti. Me gustaba sentir que no teníamos que preparar nada para disfrutar el rato. Me gustaba mirarte mientras hablabas, escuchar tus historias y hacer llamada y amanecer juntos. Son detalles que quizás en ese momento parecían normales, pero que hoy recuerdo con muchísimo cariño.\n\nCreo que una de las cosas más bonitas de compartir la vida con alguien es precisamente eso: encontrar felicidad en lo cotidiano. No siempre hacen falta viajes, regalos o planes enormes. A veces basta con caminar un rato, sentarnos a conversar, comer helado juntos o quedarnos compartiendo el tiempo. Y contigo llegué a disfrutar mucho de esas cosas.\n\nMe gusta pensar que, entre tantas cosas que vivimos, también tuvimos esos ratitos en los que todo se sentía más tranquilo. Y aunque hoy las cosas sean diferentes, no voy a fingir que esos recuerdos no significan nada para mí. Los guardo porque fueron nuestros, porque en ellos también está una parte de lo que construimos y porque me recuerdan lo mucho que disfrutaba compartir mi tiempo contigo.\n\nSi algo quisiera volver a hacer contigo, no necesariamente sería un plan enorme. Me gustaría volver a tener una de esas tardes en las que podamos hablar sin mirar tanto el reloj, reírnos de cualquier bobada, ver una película, comer helado, cocinarte o cocinar juntos y disfrutar de nuestra compañía. Sin expectativas de que todo tenga que salir perfecto, sin tener que demostrar nada, simplemente compartiendo un momento bonito.\n\nHoy te dejo esta fotografía porque me gustaría que recordaras algo de esa sensación. Simplemente quiero que sepas que yo también recuerdo esos pequeños momentos, que los valoro y que muchas veces fueron precisamente esos los que más feliz me hicieron.\n\nGracias por esos momentos bonitos.",
+            "photo": "fotos/dia5.jpeg",
+            "photoCaption": "Esos pequeños momentos que tanto me hicieron feliz.",
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 6,
+            "category": "Víspera de Velitas",
+            "title": "Un deseo con tu nombre",
+            "message": "Mañana es 7 de diciembre, el Día de las Velitas, y no sabes cuánto me gustaría poder estar contigo para vivirlo juntos.\n\nMe imagino los dos escogiendo una velita, buscando dónde ponerla, encendiéndola y quedándonos un ratito mirándola mientras pedimos nuestros deseos. Y aunque parezca un plan muy sencillo, para mí sería uno de esos momentos que quisiera guardar para siempre.\n\nSi pudiera pedir algo esta noche, sería poder tenerte cerquita, abrazarte y prender una velita contigo. No necesitaría nada más. Me gustaría que, mientras la encendemos, pudiéramos pedir por nuestros sueños, por esas metas que cada uno tiene, por las cosas bonitas que queremos conseguir y por todo lo bueno que la vida todavía tenga preparado para nosotros.\n\nYo pediría por ti. Por tu felicidad, por tus sueños, por cada una de esas cosas que quieres lograr y por que nunca te falten motivos para sonreír. Pediría que la vida te dé muchas oportunidades, que puedas sentirte orgullosa de ti misma y que nunca pierdas esa personita tan especial que eres.\n\nY claro, también pediría por nosotros. Por nuestros sueños, por lo que alguna vez imaginamos juntos y por la oportunidad de seguir construyendo cosas bonitas. Pediría que aprendamos a cuidarnos mejor, a entendernos, a escucharnos y a no dejar que las dificultades nos hagan olvidar todo lo bonito que podemos compartir.\n\nNo sé qué nos tenga preparado el futuro, pero sí sé que hay muchos momentos que me gustaría vivir contigo. Me gustaría que algún día tengamos nuestras propias tradiciones, que cada diciembre podamos encender una velita juntos, recordar todo lo que hemos conseguido y agradecer por las cosas que hemos vivido. Que podamos mirar atrás y decir: «Mira todo lo que hemos logrado».\n\nTe amo.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 7,
+            "category": "Noche de Velitas",
+            "title": "Una velita por nosotros",
+            "message": "Mi niña preciosa:\n\nEl Día de las Velitas, y quiero contarte algo que quizás no te imaginas: pedí por ti, para que estés bien, para que seas feliz y para que ese brillo tuyo no se apague.\n\nPedí que la vida te regale muchísimas razones para sonreír, que todos tus sueños se vayan haciendo realidad, que nunca te falten oportunidades para cumplir lo que tanto deseas y que cada día tengas algo bonito por lo que emocionarte. Pedí que siempre estés rodeada de amor, que te consientan mucho y que nunca olvides lo maravillosa que eres.\n\nTambién pedí que nunca se te apague esa lucecita tan bonita que tienes, cuando te ríes por cualquier bobada, cuando te pones tierna o cuando haces alguna de tus ocurrencias que tanto me encantan. Porque, si hay algo que quisiera conservar para siempre, es la oportunidad de seguir viendo esa sonrisa tan preciosa que tienes.\n\nY obviamente pedí por nosotros, porque tengo muchos sueños en los que apareces tú. Pedí por todas esas experiencias que todavía quiero vivir contigo, por los viajes que nos faltan, los lugares que queremos conocer, las comidas que queremos probar, las películas que nos quedan por ver -doomsday- jeje, y hasta por esas noches en las que terminamos hablando de cualquier cosa hasta quedarnos dormidos.\n\nMe encantaría que podamos tener una velita nuestra, una que encendamos cada 7 de diciembre y que represente todos los sueños que hemos cumplido. Imagínate, nosotros dos preparando todo, peleando por quién prende la vela, tomando fotitos y después abrazaditos mirando las lucecitas. Y seguramente yo estaría aprovechando cualquier momento para llenarte de besitos, porque ya sabes que soy bastante cursi contigo, y no te dejo quietos esos cacheticos jejeje.\n\nSi me preguntaran qué deseo pediría una vez más, no tendría que pensarlo demasiado. Pediría seguir teniendo la dicha de verte feliz, de acompañarte en tus logros, de celebrar tus alegrías y de ser esa persona que pueda darte un abrazo cuando tengas un día malo.\n\nQuiero que cumplas cada uno de tus sueños, mi niña. Que llegues tan lejos como quieras, que tengas una vida llena de aventuras y que nunca te falten motivos para sentirte la niña más afortunada del mundo. Y ojalá me permitas estar cerquita para aplaudirte en cada logro y recordarte lo orgulloso que estoy de ti.\n\nQuiero que sepas y te lo metas en la cabeza: realmente te amodoro mucho, mi niña hermosa. Me acuerdo cómo el 7 de velitas anterior no pudimos compartir tanto, me dejaste esperando 3 horas JAJAJAJ, pero valió la pena por lo que compartimos juntos. Aunque no haya sido mucho tiempo, me encantó vivir ese día contigo, cómo conviviste con mi familia me hizo muy feliz y cómo conviví con la tuya. Ese día te di las cartas y me dio mucha pena porque no sabía cómo reaccionarías, pero igual me alegró verte tan feliz.",
+            "photo": "fotos/dia7.jpeg",
+            "photoCaption": "Una velita por nosotros y por todos los sueños que nos faltan.",
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 8,
+            "category": "Risas y Complicidad",
+            "title": "Siempre podemos volver a reír juntos",
+            "message": "Primero que todo, espero que te esté gustando este pequeño calendario. De verdad lo he hecho con muchísimo cariño, pensando en ti y en cada detallito que quería preparar para estos días. Quizás algunas cartas sean más cursis que otras, quizás algunas te hagan reír y otras te recuerden momentos que hemos vivido, pero todas tienen algo en común: las hice pensando en ti.\n\n¿Sabes por qué se me ocurrió hacer esto? Porque pensé que tal vez algún día podrías tener uno de esos días en los que no te sientes tan bien, en los que estás cansadita, tienes muchas cosas en la cabeza o simplemente necesitas un poquito de cariño. Y me gustaría que pudieras abrir alguna de estas cartitas, leerla y sonreír aunque sea un poquito. Que recuerdes que hay alguien que se tomó el tiempo de pensar en ti, de preparar algo especialmente para ti y de buscar una manera de hacerte sentir querida.\n\nNo tienes que esperar a que sea diciembre para leerlas, ni seguir un orden. Puedes volver a ellas cuando quieras, incluso releer alguna que ya hayas abierto. Me haría muy feliz saber que alguna de estas pequeñas sorpresas consiguió alegrarte un día.\n\nY bueno, hoy también tienes una sorpresita, otro cuponcito —espero no los estés dejando acumular -.-—, esta vez es un vale por una salida para comer algo rico juntos. No soy Maluma, pero solo había presupuesto para mí, es lo que hay jsjs. Quiero invitarte a escoger algo que se te antoje, ir a comer, hablar de nuestras bobaditas y pasar un ratito bonito.\n\nMe gustaría que pudiéramos volver a compartir esas noches en las que nos reíamos por cualquier cosa, cuando empezábamos hablando de un tema y terminábamos diciendo las cosas más absurdas del mundo. Esas veces en las que nos daba sueño, pero ninguno quería dejar de hablar porque siempre aparecía algo más que contar o alguna bobada que nos hacía reír otra vez.\n\nExtraño esas risas contigo, mi niña. Me encanta cuando te ríes de verdad, cuando te salen esas ocurrencias tuyas y cuando terminamos contagiándonos la risa sin siquiera saber por qué. Quisiera que volviéramos a tener muchos momentos así, que podamos conocernos de nuevo en algunos aspectos y seguir descubriendo lo bonito que es compartir tiempo juntos.\n\nEste cuponcito no tiene ninguna condición ni fecha límite. Quiero que lo usemos cuando a ti también te nazca, cuando tengas ganas de salir, comer algo rico y regalarle un ratito a nosotros. No tiene que ser una cita espectacular; con verte sonreír y escucharte reír ya tendría un plan precioso.\n\nEspero que te esté gustando todo esto, mi niña. Lo estoy haciendo con mucha ilusión, imaginándome tu carita al abrir cada detallito y esperando que, entre tantas sorpresas, encuentres muchas razones para sonreír.\n\nTe amo muchísimo, mi niña chiquita. Y ojalá nos queden muchísimas noches de risas, conversaciones interminables y momentos que algún día recordemos con una sonrisa.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": {
+                  "title": "Vale por una salida a comer algo rico juntos",
+                  "description": "Sin condiciones ni fecha límite: para elegir algo que se te antoje, conversar de nuestras bobaditas y reírnos un rato cuando te nazca."
+            }
+      },
+      {
+            "day": 9,
+            "category": "Admiración y Orgullo",
+            "title": "Lo admirable que eres",
+            "message": "Hoy quiero dedicarte esta cartita para hablarte de algo que quizás no te digo tan seguido como debería: lo mucho que te admiro. Y no me refiero solamente a tus logros, a las cosas que consigues o a todo lo que haces bien. Me refiero a ti, a esa persona que eres, a tu manera de enfrentar la vida y a esa fuerza que tienes incluso cuando probablemente ni tú misma te das cuenta.\n\nUna de las cosas que siempre me ha llamado la atención de ti es que, aunque a veces las cosas se pongan difíciles, buscas la manera de seguir adelante. He visto cómo te esfuerzas por tus cosas, cómo te preocupas por cumplir con tus responsabilidades, cómo intentas encontrar soluciones y cómo, incluso cuando estás cansadita o tienes mil cosas en la cabeza, sigues intentando dar lo mejor de ti. Quizás tú no siempre lo notes, pero yo sí he podido ver ese esfuerzo, y de verdad me parece algo precioso.\n\nTambién admiro mucho esa combinación tan tuya de ser una niña sensible, tierna y al mismo tiempo tener una fuerza enorme, con ese bíceps tan grande. Porque sé que hay cosas que te afectan, que a veces te preocupas demasiado o que puedes llegar a dudar de ti misma, pero eso no significa que seas débil. Al contrario, creo que sentir tanto y aun así encontrar la manera de continuar dice muchísimo de la persona que eres.\n\nY quiero que entiendas algo: no tienes que poder con todo, ni tienes que demostrarle a nadie que eres capaz de hacer las cosas perfectamente. No tienes que estar bien todos los días, ni tener siempre una respuesta para todo. También tienes derecho a cansarte, a equivocarte, a llorar, a cambiar de opinión y a tomarte un descanso. Eso no te hace menos valiosa, ni borra todo lo que has conseguido.\n\nOjalá pudieras verte por un momento con los ojitos con los que yo te veo. Quizás entenderías por qué me siento tan orgulloso de ti, incluso por esas pequeñas cosas que para ti pueden parecer insignificantes. Me encanta cuando me cuentas algo que lograste, como cuando tus profes te felicitan, cuando me hablas de tus planes, de lo que quieres hacer o de alguna cosa que te emociona. Me gusta escucharte, verte ilusionada y saber que tienes tantas cosas por las que quieres luchar. Incluso cuando no entiendo del todo algún tema, me encanta que me lo cuentes, porque sé que es importante para ti y porque me gusta conocer cada vez más de esa cabecita tuya.\n\nQuiero que nunca permitas que un mal día te haga olvidar lo mucho que vales. Que si algo no sale como esperabas, no pienses que no eres suficiente. Que si te equivocas, recuerdes que equivocarse también hace parte de aprender. Y que si algún día sientes que no estás avanzando, mires hacia atrás y te des cuenta de todo lo que has recorrido para llegar hasta donde estás.\n\nYo deseo de corazón que cumplas tus metas, que estudies, trabajes, viajes, conozcas lugares preciosos y hagas todas esas cosas que alguna vez me has contado. Quiero que tengas la oportunidad de convertirte en esa mujer que sueñas ser, pero también quiero que disfrutes el camino, que no te exijas tanto y que te permitas celebrar cada pequeño logro.\n\nY aunque esta carta sea para recordarte lo mucho que te admiro, también quiero decirte que me encanta poder conocer todas tus versiones: la niña que se emociona por cualquier bobadita, la que se pone tierna cuando quiere cariñitos, la que se concentra en sus cosas, la que tiene grandes sueños y hasta la que se desespera cuando algo no le sale como quiere. Todas esas partes hacen que seas tú, y cada una tiene algo que me encanta.\n\nNunca dudes de lo especial que eres, mi niña. No necesitas ser perfecta para que alguien pueda admirarte, y mucho menos para merecer cosas bonitas. Espero que la vida te permita descubrir todo lo que eres capaz de lograr y que nunca pierdas esa esencia tan bonita que te hace ser tú.\n\nEstoy muy orgulloso de ti, de tus esfuerzos, de tus avances y de la persona que eres. Ojalá hoy puedas regalarte un poquito de ese cariño y esa paciencia que tantas veces mereces.\n\nTe amo muchísimo, mi niña preciosa. Nunca dejes de creer en ti, porque yo sé que tienes muchísimo por delante y que todavía te esperan cosas maravillosas.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 10,
+            "category": "Recuerdo",
+            "title": "Cuando reírnos era nuestra mejor forma de descansar",
+            "message": "Hay días en los que uno extraña sobre todo el humor, las bromas internas y esa facilidad para reírse juntos cuando algo salía chistoso o inesperado.\n\nLa risa tiene una forma muy particular de sanar tensiones. Cuando dos personas logran reírse de verdad, por unos minutos desaparece el peso de las preocupaciones y todo se vuelve más humano y cercano.\n\nGuardo en la memoria muchas anécdotas divertidas, ocurrencias espontáneas y momentos en los que nos reíamos hasta que dolía el estómago por cualquier detalle absurdo.\n\nHoy me gusta pensar que, pase lo que pase, esos momentos de alegría compartida existieron y dejaron una huella luminosa. No hay necesidad de forzar nada para recordarlos con afecto.\n\nTe comparto una imagen para acompañar este recuerdo de risas, deseando que hoy tengas motivos reales y sinceros para sonreír.\n\nQue nunca te falte el buen humor ni la ligereza en los días que vienen.",
+            "photo": "fotos/dia10.jpeg",
+            "photoCaption": "Que nunca te falten motivos para reír así.",
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 11,
+            "category": "Música",
+            "title": "Una canción para acompañar el camino de hoy",
+            "message": "La música tiene el poder de acompañar un estado de ánimo sin invadirlo. A veces una canción nos da energía, otras veces nos calma y otras simplemente nos hace sentir acompañados mientras hacemos nuestras cosas.\n\nA lo largo de la vida uno va asociando ciertas melodías a estaciones, a viajes o a momentos específicos. Cuando escucho una canción que encaja con un día tranquilo, me gusta pensar que tal vez a ti también te sirva como banda sonora para desconectarte un rato.\n\nHoy te dejo una recomendación musical en esta carta. No lleva ningún mensaje oculto ni doble intención: es solo una canción bonita para escuchar mientras vas en camino a algún lado o estás descansando.\n\nSi te gusta, quédatela; si no es el momento, pasa de largo sin problema. Todo aquí está hecho para sumar calma, nunca ruido.\n\nEspero que el día de hoy avance a un ritmo amable para ti y que encuentres ratos de verdadera tranquilidad.\n\nUn abrazo respetuoso y los mejores deseos para este 11 de diciembre.",
+            "photo": null,
+            "photoCaption": null,
+            "song": {
+                  "title": "golden hour",
+                  "artist": "JVKE",
+                  "url": "https://open.spotify.com/search/golden%20hour%20JVKE",
+                  "note": "Una melodía cálida para acompañar una tarde tranquila."
+            },
+            "voucher": null
+      },
+      {
+            "day": 12,
+            "category": "Recuerdo y Sinceridad",
+            "title": "Tu espacio, tus tiempos y un recuerdo de este día",
+            "message": "Llegamos al día doce, justo a la mitad de este calendario de veinticuatro días. Hoy quiero detenerme un momento para reafirmar algo fundamental: tu tranquilidad y tu espacio van primero.\n\nA veces, cuando alguien quiere hacer un detalle o pedir disculpas, puede generar sin querer la sensación de estar invadiendo o presionando. Por eso quiero ser muy claro contigo: este calendario está aquí para que lo abras cuando quieras, como quieras y sin ninguna obligación.\n\nSi algún día no te provoca leer, si prefieres tomarte varios días entre carta y carta o si simplemente decides no abrir más, lo entiendo y lo respeto. Tu paz mental vale mucho más que cualquier gesto mío.\n\nQuererte bien o desearte bien hoy significa respetar tus límites, aceptar la realidad tal como es y no convertir un detalle en una trampa emocional.\n\nHoy quise acompañar esta carta con una foto que dejé para este día doce, deseando de corazón que tengas calma y buenos momentos.\n\nQue esta segunda mitad de diciembre te encuentre serena, libre de cargas y rodeada de lo que te hace bien.",
+            "photo": "fotos/dia12.jpeg",
+            "photoCaption": "Un recuerdo especial para el día 12 de diciembre.",
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 13,
+            "category": "Detalle",
+            "title": "Caminar un rato sin mirar el reloj",
+            "message": "Hoy es trece de diciembre y quería hablarte de algo tan simple como salir a caminar sin prisa, respirar aire fresco y dejar que la mente se ordene sola.\n\nCuando pasamos mucho tiempo frente a pantallas, pendientes o preocupaciones, caminar un rato al aire libre ayuda a cambiar la perspectiva. Ver las luces, los árboles o las calles con calma suele devolvernos un poco de aire.\n\nSiempre me pareció que caminar era una de las formas más honestas de conversar o de pensar sin apuros, sin que nadie te esté corriendo.\n\nHoy te dejo este vale sencillo por si en algún momento te provoca un plan tranquilo, sin complicaciones y a tu ritmo.\n\nComo todos los demás, es un detalle abierto y sin presiones, pensado solo como una gentileza.\n\nQue hoy tengas un día despejado y un momento de calma real.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": {
+                  "title": "Vale por una caminata tranquila",
+                  "description": "Un paseo sin afán para conversar o ver las luces cuando tú lo desees."
+            }
+      },
+      {
+            "day": 14,
+            "category": "Recuerdo",
+            "title": "Los pequeños instantes que construyeron cercanía",
+            "message": "Hay una frase que suele cumplirse en casi todas las historias: lo que más recordamos no es lo más caro ni lo más elaborado, sino los pequeños instantes donde nos sentimos cerca.\n\nUn mensaje inesperado, un detalle sencillo, una mirada cómplice o una conversación larga a final del día son cosas que parecen mínimas en el momento, pero que con el tiempo cobran un significado especial.\n\nAl repasar esos instantes, siento agradecimiento por haber vivido una etapa en la que compartimos tanto de nuestra cotidianidad.\n\nNo escribo esto desde la nostalgia amarga, sino desde el reconocimiento sereno de lo que fue.\n\nHoy dejé este día sin foto para que el recuerdo del día 12 tenga su propio espacio en el calendario.\n\nQue hoy tengas un domingo o un día muy sereno, con espacio para descansar.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 15,
+            "category": "Mitad de Mes",
+            "title": "Mitad de diciembre: respirar y seguir adelante",
+            "message": "Ya estamos en la mitad de diciembre. El año se va cerrando poco a poco y esta fecha suele traer un balance natural de lo vivido, de lo aprendido y de lo que dejamos atrás.\n\nA veces uno llega a mitad de mes sintiendo que el año pasó volando, con cosas que salieron bien y otras que no salieron como uno esperaba. Lo importante es no tratarnos con dureza innecesaria y reconocer también lo que sí logramos sostener.\n\nDeseo de corazón que este cierre de año sea para ti un tiempo de alivio, de claridad y de pasos firmes hacia lo que te haga feliz.\n\nTe dejo una canción luminosa para acompañar este punto medio del mes, con buenos deseos sinceros.\n\nGracias por haber abierto esta carta número quince.\n\nQue la segunda mitad de diciembre sea amable y luminosa contigo.",
+            "photo": null,
+            "photoCaption": null,
+            "song": {
+                  "title": "Here Comes The Sun",
+                  "artist": "The Beatles",
+                  "url": "https://open.spotify.com/search/Here%20Comes%20The%20Sun",
+                  "note": "Un recordatorio luminoso para la segunda mitad del mes."
+            },
+            "voucher": null
+      },
+      {
+            "day": 16,
+            "category": "Sinceridad",
+            "title": "Lo que aprendí sobre escuchar y cuidar las palabras",
+            "message": "Hoy quiero escribirte sobre una lección que me quedó muy grabada: la importancia de escuchar de verdad y de cuidar cómo hablamos cuando hay tensiones.\n\nA veces uno cree que está escuchando cuando en realidad solo está esperando su turno para responder o para defender su punto. Con el tiempo entendí que escuchar con atención significa poner pausa al orgullo y tratar de comprender qué siente la otra persona.\n\nTambién aprendí que las palabras pesan. En momentos de molestia o cansancio, decir algo brusco o frío puede dejar una marca que tarda mucho en disiparse, incluso cuando después uno se arrepienta.\n\nReconocer esto contigo es parte de mi crecimiento personal. Ojalá esta conciencia me acompañe siempre en la forma en que me relaciono con los demás.\n\nTe digo esto con sinceridad y sin esperar nada a cambio, simplemente porque me parece honesto compartirlo.\n\nQue hoy tengas un día tranquilo, con palabras bonitas y buen ambiente a tu alrededor.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 17,
+            "category": "Navidad",
+            "title": "El sentido más tranquilo de estas fechas",
+            "message": "Más allá de las compras, las luces o las reuniones, lo que más valoro de la Navidad es la invitación a bajar el ritmo y a desearle bien a las personas que han marcado nuestra vida.\n\nCuando uno crece, entiende que las fechas bonitas no se miden por lo ruidosas que sean, sino por la paz que dejan. Estar en calma, agradecer lo vivido y desearle lo mejor a los demás es una forma muy sana de cerrar ciclos.\n\nTú siempre vas a formar parte de una etapa importante de mi historia, y hoy te deseo con toda sinceridad que estas fiestas te traigan serenidad y alegría.\n\nQue no falte la calidez en tu hogar ni las ganas de disfrutar lo bueno que tienes hoy.\n\nGracias por leer esta carta número diecisiete.\n\nQue tengas un día muy bonito y tranquilo.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 18,
+            "category": "Detalle",
+            "title": "Una tarde tranquila para descansar la mente",
+            "message": "Ya faltan pocos días para Nochebuena y los ritmos suelen acelerarse. Hoy te dejo una carta pensada para desconectar y descansar la mente un rato.\n\nA veces una buena película, una serie ligera o quedarse en casa sin tener que cumplir con nadie es exactamente lo que el cuerpo y la cabeza piden.\n\nEste vale es un detalle sencillo para esos días en los que solo provoca un plan relajado y sin complicaciones.\n\nÚsalo o guárdalo como prefieras; aquí no hay exigencias de ningún tipo.\n\nQue hoy puedas descansar bien y soltar las tensiones del día.\n\nUn saludo respetuoso y mis mejores deseos para ti.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": {
+                  "title": "Vale por una tarde de película",
+                  "description": "Un plan relajado y sin prisas para desconectar cuando tú lo decidas."
+            }
+      },
+      {
+            "day": 19,
+            "category": "Recuerdo",
+            "title": "Un recuerdo que miro con agradecimiento",
+            "message": "Hoy quería incluir una foto más y escribirte sobre cómo cambia la forma en que recordamos cuando dejamos ir el resentimiento.\n\nCuando hay heridas abiertas, mirar una foto o recordar una etapa puede doler o incomodar. Pero cuando las cosas se van acomodando con paz, los recuerdos bonitos pueden volver a verse con gratitud, sin que eso signifique querer retroceder el tiempo.\n\nAgradezco haber vivido momentos alegres y cercanos. Me quedo con el aprendizaje y con el cariño sano de desear que estés bien.\n\nOjalá hoy tengas un día apacible y lleno de cosas positivas.\n\nGracias por leer esta décima novena carta.\n\nQue tengas un excelente día.",
+            "photo": "fotos/dia19.jpeg",
+            "photoCaption": "Recordar con paz y gratitud.",
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 20,
+            "category": "Música",
+            "title": "Una melodía suave para acercarnos al final del mes",
+            "message": "Estamos en el día veinte de diciembre. El año está a punto de terminar y hoy quiero dejarte una canción suave para acompañar estos últimos días antes de Navidad.\n\nA veces una canción tranquila ayuda a ordenar pensamientos mientras cae la tarde. Es un pequeño respiro sonoro para este tramo final del mes.\n\nEscúchala cuando tengas un momento libre si te apetece.\n\nMi deseo sigue siendo el mismo de principio a fin: que estés bien, que estés tranquila y que el próximo año te traiga cosas muy buenas.\n\nGracias por acompañarme hasta esta carta número veinte.\n\nQue tengas una tarde serena y muy agradable.",
+            "photo": null,
+            "photoCaption": null,
+            "song": {
+                  "title": "Better Together",
+                  "artist": "Jack Johnson",
+                  "url": "https://open.spotify.com/search/Better%20Together%20Jack%20Johnson",
+                  "note": "Suave y cálida para acompañar estos últimos días de diciembre."
+            },
+            "voucher": null
+      },
+      {
+            "day": 21,
+            "category": "Sinceridad",
+            "title": "Soltar lo que pesó y desear lo mejor de corazón",
+            "message": "Hoy es veintiuno de diciembre, el solsticio y uno de los últimos días antes de la víspera navideña. Quería escribirte sobre soltar lo que pesó sin guardar amargura.\n\nEn toda relación humana hay momentos de luz y momentos de sombra. Aferrarse a lo que dolió o a lo que no pudo ser solo hace más pesado el camino de ambos.\n\nHoy quiero reiterarte mi disculpa sincera por mis errores y, al mismo tiempo, desearte de corazón que tengas un camino libre de cargas, con claridad y bienestar.\n\nQue lo que venga para ti en el próximo año esté lleno de oportunidades bonitas, salud y estabilidad emocional.\n\nGracias por haber abierto esta carta.\n\nQue tengas un día muy tranquilo y lleno de paz.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 22,
+            "category": "Detalle",
+            "title": "Un comodín amable por si algún día hace falta",
+            "message": "A veces uno no necesita un plan elaborado, sino saber que cuenta con un gesto amable o una mano disponible si en algún momento se presenta algo.\n\nEste vale comodín está pensado desde el respeto y la buena voluntad, sin ninguna pretensión ni presión.\n\nSi algún día te provoca o lo necesitas, ahí está; si no, queda simplemente como un buen deseo.\n\nTe deseo días muy tranquilos en esta recta final del año.\n\nGracias por leer hasta aquí.\n\nQue tengas un día muy bonito.",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": {
+                  "title": "Vale Comodín: Un gesto de buena voluntad",
+                  "description": "Válido sin presiones ni condiciones, como un detalle amable y respetuoso."
+            }
+      },
+      {
+            "day": 23,
+            "category": "Víspera",
+            "title": "A un paso de Nochebuena: gracias por este diciembre",
+            "message": "Hoy es veintitrés de diciembre y ya se siente muy cerca la Nochebuena. Quería darte las gracias por haberme permitido hacer este calendario y por el tiempo que le hayas dedicado a leer estas cartas.\n\nSé que no es un detalle común, y por eso mismo quise cuidarlo con respeto, palabras sinceras y cero presión.\n\nEspero que mañana tengas una noche muy especial, rodeada de personas que te quieren bien, buena comida y momentos de alegría genuina.\n\nQue la paz sea lo que más se sienta en tu casa y en tu corazón esta Navidad.\n\nUn abrazo respetuoso y los mejores deseos para ti y los tuyos.\n\n¡Hasta mañana, en víspera de Navidad!",
+            "photo": null,
+            "photoCaption": null,
+            "song": null,
+            "voucher": null
+      },
+      {
+            "day": 24,
+            "category": "Nochebuena",
+            "title": "Feliz Navidad, con gratitud y los mejores deseos",
+            "message": "Llegamos al día veinticuatro de diciembre, Nochebuena. Hoy se abre el último sobre de este calendario y quiero cerrarlo con gratitud, respeto y los mejores deseos para tu vida.\n\nA lo largo de estas cartas quise contarte cómo miro lo que vivimos, pedirte perdón de forma sincera por mis errores, agradecer los buenos momentos y dejarte claro que te deseo lo mejor sin esperar nada a cambio.\n\nQue esta Navidad te regale tranquilidad, salud, alegría compartida y la certeza de que mereces cosas buenas.\n\nQue el año nuevo llegue cargado de metas cumplidas, paz mental y momentos que te hagan sonreír de verdad.\n\nGracias por haber sido parte de mi historia y por el respeto con el que cierro este ciclo de cartas.\n\n¡Feliz Navidad! (Y como diría Snoopy en Navidad: que nunca falten las luces, el cariño tranquilo y las ganas de compartir algo bonito). Hoy y siempre, te deseo lo mejor.",
+            "photo": "fotos/dia24.jpeg",
+            "photoCaption": "Con todo el respeto y los mejores deseos en esta Navidad.",
+            "song": {
+                  "title": "Have Yourself a Merry Little Christmas",
+                  "artist": "Frank Sinatra",
+                  "url": "https://open.spotify.com/search/Have%20Yourself%20a%20Merry%20Little%20Christmas",
+                  "note": "Para cerrar el calendario con paz y espíritu navideño."
+            },
+            "voucher": {
+                  "title": "Deseo de Navidad: Paz y Alegría Todo el Año",
+                  "description": "Válido todos los días del próximo año: cuenta siempre con mis mejores deseos."
+            }
+      }
+];
+
+    let previewMode = false;
+    let openedDays = new Set(JSON.parse(localStorage.getItem(CONFIG.storageKey) || '[]'));
+
+    function getUnlockedMaxDay() {
+      if (previewMode) return 24;
+      if (CONFIG.simulatedDayOfDecember !== null) return CONFIG.simulatedDayOfDecember;
+      const now = new Date();
+      if (now.getMonth() === CONFIG.targetMonth) {
+        return Math.min(24, now.getDate());
+      }
+      return now.getMonth() > CONFIG.targetMonth ? 24 : 1;
+    }
+
+    function saveProgress() {
+      localStorage.setItem(CONFIG.storageKey, JSON.stringify([...openedDays]));
+      updateProgressUI();
+    }
+
+    function updateProgressUI() {
+      const progressEl = document.getElementById('progressText');
+      progressEl.textContent = `${openedDays.size} de 24 sobres abiertos`;
+    }
+
+    let toastTimeout;
+    function showToast(message, icon = '✨') {
+      const container = document.getElementById('toastContainer');
+      document.getElementById('toastMessage').textContent = message;
+      document.getElementById('toastIcon').textContent = icon;
+      container.classList.remove('opacity-0', 'translate-y-4');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        container.classList.add('opacity-0', 'translate-y-4');
+      }, 3000);
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('adventGrid');
+      const maxUnlocked = getUnlockedMaxDay();
+      grid.innerHTML = '';
+
+      adventDays.forEach((item) => {
+        const isUnlocked = item.day <= maxUnlocked;
+        const isOpened = openedDays.has(item.day);
+
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.dataset.day = item.day;
+
+        if (isUnlocked) {
+          card.className = `door-card door-unlocked relative group rounded-2xl p-4 sm:p-5 text-left flex flex-col justify-between min-h-[145px] border transition-all ${
+            isOpened
+              ? 'bg-pine-950/75 border-gold-400/35 text-cream-100'
+              : 'bg-gradient-to-br from-burgundy-800 to-burgundy-900 border-gold-400/70 text-cream-50 door-available-pulse'
+          }`;
+        } else {
+          card.className =
+            'door-card relative rounded-2xl p-4 sm:p-5 text-left flex flex-col justify-between min-h-[145px] bg-pine-950/45 border border-cream-50/10 text-cream-300/50 cursor-not-allowed';
+        }
+
+        const hasPhoto = Boolean(item.photo);
+        const hasSong = Boolean(item.song);
+        const hasVoucher = Boolean(item.voucher);
+
+        card.innerHTML = `
+          <div class="flex items-start justify-between w-full">
+            <div>
+              <span class="block text-[10px] uppercase tracking-widest ${isUnlocked ? 'text-gold-300' : 'text-cream-300/40'}">
+                Día
+              </span>
+              <span class="font-serif text-2xl sm:text-3xl font-bold ${isUnlocked ? 'text-cream-50' : 'text-cream-300/45'}">
+                ${item.day}
+              </span>
+            </div>
+            <span class="text-sm ${isUnlocked ? 'text-gold-300' : 'text-cream-300/40'}">
+              ${isUnlocked ? (isOpened ? '💌' : '✦') : '🔒'}
+            </span>
+          </div>
+
+          <div class="mt-3">
+            <p class="font-serif text-xs sm:text-sm font-medium line-clamp-2 ${
+              isUnlocked ? 'text-cream-100 group-hover:text-gold-300 transition-colors' : 'text-cream-300/40'
+            }">
+              ${isUnlocked ? item.title : `Disponible el ${item.day} de dic.`}
+            </p>
+            ${
+              isUnlocked
+                ? `<div class="flex items-center gap-1.5 mt-2 text-[11px] opacity-80">
+                    ${hasPhoto ? '<span title="Incluye foto">📷</span>' : ''}
+                    ${hasSong ? '<span title="Incluye canción">🎵</span>' : ''}
+                    ${hasVoucher ? '<span title="Incluye vale">🎟️</span>' : ''}
+                    <span class="text-gold-300/90 ml-auto">${isOpened ? 'Abierto' : 'Abrir'}</span>
+                  </div>`
+                : ''
+            }
+          </div>
+        `;
+
+        card.addEventListener('click', () => {
+          if (!isUnlocked) {
+            card.classList.remove('animate-shake');
+            void card.offsetWidth;
+            card.classList.add('animate-shake');
+            showToast(`El sobre del ${item.day} de diciembre se abre ese día`, '🔒');
+            return;
+          }
+          openDayModal(item.day);
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    function openDayModal(dayNumber) {
+      const item = adventDays.find((d) => d.day === dayNumber);
+      if (!item) return;
+
+      document.getElementById('modalDayBadge').textContent = item.day;
+      document.getElementById('modalCategoryLabel').textContent = `${item.category} • ${item.day} de Diciembre`;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalMessage').textContent = item.message;
+
+      const wordCount = item.message.trim().split(/\s+/).length;
+      const estPages = Math.max(2, Math.ceil(wordCount / 260));
+      document.getElementById('modalLengthBadge').textContent = `Carta extensa (~${estPages} páginas)`;
+
+      const photoSec = document.getElementById('modalPhotoSection');
+      if (item.photo) {
+        document.getElementById('modalPhotoImg').src = item.photo;
+        document.getElementById('modalPhotoCaption').textContent = item.photoCaption || '';
+        photoSec.classList.remove('hidden');
+      } else {
+        photoSec.classList.add('hidden');
+      }
+
+      const songSec = document.getElementById('modalSongSection');
+      if (item.song) {
+        document.getElementById('modalSongTitle').textContent = item.song.title;
+        document.getElementById('modalSongArtist').textContent = item.song.artist;
+        document.getElementById('modalSongLink').href = item.song.url;
+        document.getElementById('modalSongNote').textContent = item.song.note || '';
+        songSec.classList.remove('hidden');
+      } else {
+        songSec.classList.add('hidden');
+      }
+
+      const voucherSec = document.getElementById('modalVoucherSection');
+      if (item.voucher) {
+        document.getElementById('modalVoucherTitle').textContent = item.voucher.title;
+        document.getElementById('modalVoucherDesc').textContent = item.voucher.description;
+        voucherSec.classList.remove('hidden');
+      } else {
+        voucherSec.classList.add('hidden');
+      }
+
+      openedDays.add(dayNumber);
+      saveProgress();
+      renderGrid();
+
+      const modal = document.getElementById('dayModal');
+      const card = document.getElementById('modalCard');
+      card.scrollTop = 0;
+      card.classList.remove('letter-modal-enter');
+      void card.offsetWidth;
+      card.classList.add('letter-modal-enter');
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDayModal() {
+      const modal = document.getElementById('dayModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeDayModal);
+    document.getElementById('modalDoneBtn').addEventListener('click', closeDayModal);
+    document.getElementById('dayModal').addEventListener('click', (e) => {
+      if (e.target.id === 'dayModal') closeDayModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !document.getElementById('dayModal').classList.contains('hidden')) {
+        closeDayModal();
+      }
+    });
+
+    const canvas = document.getElementById('snowCanvas');
+    const ctx = canvas.getContext('2d');
+    let flakes = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    for (let i = 0; i < 95; i++) {
+      const isGold = i % 6 === 0;
+      flakes.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: isGold ? Math.random() * 2.2 + 1.1 : Math.random() * 2.6 + 0.8,
+        d: Math.random() * 0.75 + 0.25,
+        drift: Math.random() * 0.7 - 0.35,
+        gold: isGold,
+        phase: Math.random() * Math.PI * 2,
+      });
+    }
+
+    function drawSnow() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (const f of flakes) {
+        f.phase += 0.025;
+        const alpha = f.gold
+          ? 0.35 + 0.35 * Math.sin(f.phase)
+          : 0.72;
+        ctx.fillStyle = f.gold
+          ? `rgba(233, 209, 139, ${alpha.toFixed(2)})`
+          : `rgba(253, 248, 245, ${alpha.toFixed(2)})`;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fill();
+
+        f.y += f.d;
+        f.x += f.drift + Math.sin(f.phase * 0.6) * 0.15;
+        if (f.y > canvas.height) {
+          f.y = -6;
+          f.x = Math.random() * canvas.width;
+        }
+        if (f.x < -10) f.x = canvas.width + 10;
+        if (f.x > canvas.width + 10) f.x = -10;
+      }
+      requestAnimationFrame(drawSnow);
+    }
+    drawSnow();
+
+    // =========================================================================
+    // MELODÍA NAVIDEÑA SUAVE TIPO CAJITA MUSICAL (WEB AUDIO API)
+    // =========================================================================
+    let audioCtx = null;
+    let musicPlaying = false;
+    let musicTimer = null;
+    let musicVolume = 0.45; // 0.0 a 1.0
+
+    const melody = [
+      { f: 392.00, d: 520 }, { f: 440.00, d: 260 }, { f: 392.00, d: 650 }, { f: 329.63, d: 850 },
+      { f: 392.00, d: 520 }, { f: 440.00, d: 260 }, { f: 392.00, d: 650 }, { f: 329.63, d: 850 },
+      { f: 587.33, d: 650 }, { f: 587.33, d: 450 }, { f: 493.88, d: 850 },
+      { f: 523.25, d: 650 }, { f: 523.25, d: 450 }, { f: 392.00, d: 900 },
+      { f: 440.00, d: 650 }, { f: 440.00, d: 450 }, { f: 523.25, d: 520 }, { f: 493.88, d: 260 }, { f: 440.00, d: 650 },
+      { f: 392.00, d: 520 }, { f: 440.00, d: 260 }, { f: 392.00, d: 650 }, { f: 329.63, d: 950 },
+    ];
+
+    let noteIndex = 0;
+
+    function playChimeNote(freq, durationMs) {
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      const durationSec = durationMs / 1000;
+
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      const peakGain = Math.max(0.002, musicVolume * 0.24);
+      gain.gain.linearRampToValueAtTime(peakGain, now + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(now);
+      osc.stop(now + durationSec + 0.02);
+    }
+
+    function playNextNote() {
+      clearTimeout(musicTimer);
+      if (!musicPlaying || !audioCtx) return;
+
+      const current = melody[noteIndex];
+      playChimeNote(current.f, current.d);
+
+      noteIndex = (noteIndex + 1) % melody.length;
+      musicTimer = setTimeout(playNextNote, current.d + 80);
+    }
+
+    document.getElementById('musicToggleBtn').addEventListener('click', async () => {
+      const iconOff = document.getElementById('musicIconOff');
+      const iconOn = document.getElementById('musicIconOn');
+      const label = document.getElementById('musicBtnLabel');
+
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContextClass();
+      }
+
+      if (audioCtx.state === 'suspended') {
+        await audioCtx.resume();
+      }
+
+      musicPlaying = !musicPlaying;
+
+      if (musicPlaying) {
+        iconOff.classList.add('hidden');
+        iconOn.classList.remove('hidden');
+        label.textContent = 'Melodía navideña: Encendida';
+        playNextNote();
+      } else {
+        musicPlaying = false;
+        clearTimeout(musicTimer);
+        iconOn.classList.add('hidden');
+        iconOff.classList.remove('hidden');
+        label.textContent = 'Melodía navideña: Apagada';
+      }
+    });
+
+    const volumeSlider = document.getElementById('musicVolumeSlider');
+    const volumeValue = document.getElementById('musicVolumeValue');
+    volumeSlider.addEventListener('input', (e) => {
+      const pct = Number(e.target.value);
+      musicVolume = pct / 100;
+      volumeValue.textContent = `${pct}%`;
+    });
+
+    updateProgressUI();
+    renderGrid();
+  </script>
+</body>
+</html>
